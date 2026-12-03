@@ -6,7 +6,7 @@
 The objective of this project is to build an interactive Power BI dashboard analyzing student enrollments, course fee revenue, certification completion, and student demographics so training administrators and stakeholders can understand enrollment patterns, top-performing courses, and learner segments to plan future batches and grow admissions.
 
 ## Dataset used
-* `student-enrollment-data.xlsx` — Excel dataset containing student demographic/personal details, city/location, course enrollments, fee amounts, and certification status.
+* `**student-enrollment-data.xlsx`** — Excel dataset containing student demographic/personal details, city/location, course enrollments, fee amounts, and certification status.
 * `Student Enrollment and Course Analytics.pbix` — Power BI report, data model, and interactive dashboard visuals connected to the dataset.
 
 ## Questions (KPIs)
