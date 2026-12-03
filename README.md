@@ -1,7 +1,5 @@
 # Student-Enrollment-Course-Analytics-Dashboard (Interactive Dashboard creation using Microsoft Power BI)
 
-![Dashboard Preview](./screenshot.png)
-
 ## Project Objective
 The objective of this project is to build an interactive Power BI dashboard analyzing student enrollments, course fee revenue, certification completion, and student demographics so training administrators and stakeholders can understand enrollment patterns, top-performing courses, and learner segments to plan future batches and grow admissions.
 
@@ -34,3 +32,6 @@ The objective of this project is to build an interactive Power BI dashboard anal
 
 ## Final Conclusion
 To grow enrollments and fee revenue, focus promotional efforts on the core **21–29** and **32–39** age groups—which together account for over 85% of enrollments—while highlighting high-demand creative/design programs (**DaVinci Resolve**, **Adobe After Effects**, and **Autodesk 3Ds Max**) ahead of peak enrollment windows like April and November, and running targeted outreach to lift slower months such as February.
+
+
+![Dashboard Preview](./screenshot.png)
